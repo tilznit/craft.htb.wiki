@@ -1,0 +1,1 @@
+[Exploitation](https://github.com/tilznit/craft.htb/wiki#gaining-access)
